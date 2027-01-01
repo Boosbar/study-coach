@@ -1,0 +1,16 @@
+[project]
+name = "study-coach"
+version = "0.1.0"
+description = "AI 备考助手：雅思口语词块测验与间隔重复"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+study-coach = "study_coach.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
